@@ -11,7 +11,7 @@
             "relation_type": "belongsTo", // relation type, only required if "type" is "relation"
                                           // available relations: 'hasOne', 'hasMany', 'belongsTo', 'belongsToMany'
 
-            "leaf_type": "page",          // leaf type used for relation
+            "leaf_type": "page",          // id or name of leaf type that is used for relation
 
             "options": {                  // (optional) array of options, goes with specific inputs i.e. 'select'
                 "option_1": "Option 1",   // 'key' value will be stored to LCMV
