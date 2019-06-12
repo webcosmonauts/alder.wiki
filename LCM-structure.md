@@ -4,16 +4,16 @@
 {
     "lcm": {
         "entity_slug": {
-            "display_name":"Entity display text",
-            "fields": {                           // a must-have parameter,
-                                                  // if no fields needed - leave empty array
+            "display_name":"Display text",
+            "fields": {                     // a must-have parameter,
+                                            // if no fields needed - leave empty array
                 "field_slug": {},
                 "field_slug": {},
                 "field_slug": {},
             },
         },
         "entity_slug": {
-           "display_name":"Entity display text",
+           "display_name":"Display text",
            "fields": {
                 "field_slug": {},
                 "field_slug": {},
@@ -27,13 +27,13 @@
     },
     "bread": {
         "browse": {
-            "table_columns": ["title"],           // array of fields to show in browse view
+            "table_columns": ["title"],     // array of fields to show in browse view
         }
     },
     "conditions": [
         {
             "parameter": "LeafType",
-            "operator": "=",                      // (optional) if not supplied, 'equals' operator will be used
+            "operator": "=",                // (optional) if not supplied, 'equals' operator will be used
             "value": "admin-menu-item"
         }
     ]
