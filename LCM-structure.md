@@ -11,7 +11,7 @@
                                     // 'datetime-local', 'time', 'month', 'color'
 
       "relation_type": "belongsTo", // relation type, only required if "type" is "relation"
-                                    // ['hasOne', 'hasMany', 'belongsTo', 'belongsToMany']
+                                    // ['belongsTo', 'belongsToMany']
 
       "leaf_type": "page",          // id or name of leaf type that is used for relation
 
