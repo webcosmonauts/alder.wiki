@@ -11,45 +11,22 @@ class YourModifier
 
     private $fields = [
         'parent' => [
-            'display_name' => 'Strona nadrzędna',
             'type' => 'relation',
             'relation_type' => 'belongsTo',
             'leaf_type' => 'page',
             'nullable' => true,
-            'panel' => 'right',
         ],
         'template' => [
-            'display_name' => 'Szablon strony',
             'type' => 'template',
-            'panel' => 'right',
             'nullable' => true
         ],
         'thumbnail' => [
-            'display_name' => 'Miniaturka',
             'type' => 'file',
-            'panel' => 'right',
             'nullable' => true,
         ],
         'page_bg' => [
-            'display_name' => 'Tło strony',
             'type' => 'file',
-            'panel' => 'right',
             'nullable' => true
-        ],
-        'seo' => [
-            'display_name' => 'SEO',
-            'fields' => [
-                'seo_description' => [
-                    'display_name' => 'Opis',
-                    'type' => 'text',
-                    'nullable' => true,
-                ],
-                'seo_keywords' => [
-                    'display_name' => 'Słowa kluczowe',
-                    'type' => 'text',
-                    'nullable' => true,
-                ],
-            ],
         ],
     ];
 
@@ -61,9 +38,9 @@ class YourModifier
 
     private $conditions = [
         [
-            'parameter' => 'leaf-type',
+            'parameter' => 'page_template',
             'operator' => 'is',
-            'value' => 'pages',
+            'value' => 'custom_template',
         ]
     ];
  }
@@ -72,8 +49,6 @@ class YourModifier
 ## Field structure
 ```php
 'field_slug' => [
-    'display_name' => 'some field', // name of field to display near input
-
     'type' => 'relation',           // input type, options: 'relation', 'text', 'number',
                                     // 'select', 'select-multiple', 'checkbox', 'radio',
                                     // 'password', 'file', 'file-multiple', 'date',
@@ -84,12 +59,8 @@ class YourModifier
     'leaf_type' => 'page',          // id or name of leaf type that is used for relation
 
     'options' => [                  // (optional) array of options, goes with specific inputs i.e. 'select'
-        'option_1' => 'Option 1',   // 'key' value will be stored to LCMV
-        'option_2' => 'Option 2'    // 'value' is used as display text
+        'option_1', 'option_2',
     ],
-
-    'panel' => 'right',             // (optional) panel to display this field in
-                                    // by default, 'left' panel is used
 
     'default' => 'default_value',   // (optional) default value to use if user doesn't provide anything
 
